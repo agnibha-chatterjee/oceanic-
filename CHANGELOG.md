@@ -3,7 +3,6 @@
 ## 2020-10-07
 
 - Minor documentation changes
-- Re-added launch.json + fixed gitignore
 
 ## 2020-10-06
 
